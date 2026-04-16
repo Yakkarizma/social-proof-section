@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --Very-Dark-Magenta: hsl(300, 43%, 22%);
+    --Soft-Pink: hsl(333, 80%, 67%);
+
+    --Dark-Grayish-Magenta: hsl(303, 10%, 53%);
+    --Light-Grayish-Magenta: hsl(300, 24%, 96%);
+    --White: hsl(0, 0%, 100%);
+}
+
+body{
+    font-size: 15px;
+    font-family: "League Spartan", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+h1,h2{
+    font-family: "League Spartan", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    color: var(--Very-Dark-Magenta);
+}
+
+.container{
+    background-color: var(--White);
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-image: url(img/bg-pattern-top-desktop.svg), url(img/bg-pattern-bottom-desktop.svg);
+    background-repeat: no-repeat;
+    background-position: top left, bottom right;
+}
+
+.icerik{
+    width: 1100px;
+}
+
+.sutun{
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.section-1{
+    width: 50%;
+    padding-right: 50px;
+    float: left;
+}
+
+.section-1 p{
+    color: var(--Dark-Grayish-Magenta);
+    font-size: 18px;
+    line-height: 1.4rem;
+}
+
+.section-1 h1{
+    margin-bottom: 20px;
+    font-size: 60px;
+}
+
+.section-2{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.yildiz-1,.yildiz-2,.yildiz-3{
+    background-color: var(--Light-Grayish-Magenta);
+    padding: 15px 30px;
+    border-radius: 8px;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 400px;
+}
+
+.yildiz-1{
+    margin-right: 70px;
+}
+
+.yildiz-2{
+    margin-right: 35px;
+}
+
+.baslik-1{
+    margin-bottom: 10px;
+}
+
+.profil-1,.profil-2,.profil-3{
+    background-color: var(--Very-Dark-Magenta);
+    border-radius: 10px;
+    width: 350px;
+    color: var(--White);
+    padding: 40px;
+}
+
+.profil-2{
+    transform: translateY(20px);
+}
+
+.profil-3{
+    transform: translateY(40px);
+}
+
+
+.section-3{
+    display: flex;
+    justify-content: space-between;
+}
+
+.satir-1 {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.kisi-resim img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.kisi-isim{
+    margin-bottom: 8px;
+}
+
+.kisi-detaylar{
+    line-height: 1.6rem;
+}
+
+span{
+    color: var(--Soft-Pink);
+}
